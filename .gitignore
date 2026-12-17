@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+node_modules/
+cache/
+*.sqlite
+*.sqlite-*
+model.json
+graph.json
+registry.json
+candidates.json
